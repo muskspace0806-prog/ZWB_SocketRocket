@@ -1,3 +1,7 @@
+<h3 align="left">
+  <strong>中文</strong> | <a href="./README.en.md">English</a>
+</h3>
+
 # ZWB_SocketRocket
 
 基于 [SocketRocket](https://github.com/facebookincubator/SocketRocket) 封装的 WebSocket 通用工具，支持心跳、断线重连、前后台处理。
